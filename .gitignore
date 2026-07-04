@@ -1,0 +1,15 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime / temp
+*.log
+*.tmp
+*.bak
+
+# Archives
+*.zip
+*.rar
+*.7z
